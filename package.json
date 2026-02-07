@@ -1,0 +1,34 @@
+{
+  "name": "furina-bot",
+  "version": "1.0.0",
+  "description": "Este es el bot Furina 💖",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Furina-Project/Furina.git"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "gemini",
+    "furina"
+  ],
+  "author": "Furina Project",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Furina-Project/Furina/issues"
+  },
+  "homepage": "https://github.com/Furina-Project/Furina#readme",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "dotenv": "^17.2.4",
+    "pino": "^10.3.0"
+  }
+}
